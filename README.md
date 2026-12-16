@@ -25,14 +25,14 @@ spacing, 0.3 mm holes), so the default settings work. Two are worth a look:
 
 ### 2. Buy the parts
 
-All parts are in stock at [LCSC](https://www.lcsc.com). Search for the part numbers below. A few spares of the
-small resistors and capacitors are handy.
+Search [LCSC](https://www.lcsc.com) for the part numbers below. A few spares of the small resistors and
+capacitors are handy.
 
 | Qty | Refs | Part | LCSC |
 |---|---|---|---|
 | 1 | J1 | Hirose DM3CS-SF, hinged microSD socket | C202111 |
 | 1 | J2 | XUNPU FPC-05F-10PH20, 10-pin 0.5 mm FPC socket, **bottom** contact | C2856798 |
-| 1 | J3 | XUNPU FPC-0.5AS-10PWBH20, 10-pin 0.5 mm FPC socket, **top** contact | C3446068 |
+| 1 | J3 | HDGC 0.5K-AS-10PWB, 10-pin 0.5 mm FPC socket, **top** contact | [C2911753](https://jlcpcb.com/partdetail/HDGC-0_5K_AS10PWB/C2911753) |
 | 1 | U1 | 74LVC1G04 inverter, SOT-23-5 (TI SN74LVC1G04DBVR) | C7827 |
 | 5 | R2, R3, R4, R7, R8 | 47 kΩ, 0805 | C17713 |
 | 2 | R5, R6 | 470 Ω, 0805 | C17710 |
@@ -43,6 +43,10 @@ small resistors and capacitors are handy.
 | | | Thin double-sided tape | |
 
 You also need a microSD card.
+
+**J3 alternative.** The original XUNPU FPC-0.5AS-10PWBH20 (C3446068) fits the same footprint.
+From v1.2 the BOM specifies HDGC for availability. The footprint still carries the XUNPU name.
+With either socket, the opening faces the board's top edge and the LCD ribbon goes in contacts up.
 
 The FFC cable runs from the FM-1's J12 to the board's J2. The cable type and length are what the first build is
 planned with: please report back if they don't work.

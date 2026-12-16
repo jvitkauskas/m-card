@@ -197,7 +197,7 @@ def build():
     # comes down through the gap and reaches it with a little slack. J2 (the cable from J12, contacts down) under it.
     # Both turned (180), so the cable's line n lands on contact 11 - n.
     J3 = put(fpc10(board, "FPC_10P_0.5_XUNPU_FPC-0.5AS-10PWBH20", -1.16, 3.79, 1.16, 3.0, 5.35, -0.5, 4.1),
-             "J3", "FPC 10P 0.5 top contact", 90.0, 74.1, 180, "C3446068")
+             "J3", "FPC 10P 0.5 top contact", 90.0, 74.1, 180, "C2911753")  # HDGC 0.5K-AS-10PWB on the original footprint
     J2 = put(fpc10(board, "FPC_10P_0.5_XUNPU_FPC-05F-10PH20", -1.29, 3.94, 1.29, 2.5, 4.7, -0.5, 4.08),
              "J2", "FPC 10P 0.5 bottom contact", 90.0, 60.29, 180, "C2856798")
     AT = {n: 11 - n for n in range(1, 11)}
